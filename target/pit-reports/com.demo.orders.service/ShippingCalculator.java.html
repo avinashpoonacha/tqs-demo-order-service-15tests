@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <link rel="stylesheet" type="text/css" href="../style.css">
+</head>
+<body>
+
+
+<h1>ShippingCalculator.java</h1>
+
+<table class="src">
+
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@4f213a2_1'/>
+1
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_1'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>package com.demo.orders.service;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@4f213a2_2'/>
+2
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_2'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@4f213a2_3'/>
+3
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_3'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>import com.demo.orders.domain.ShippingType;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@4f213a2_4'/>
+4
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_4'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@4f213a2_5'/>
+5
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_5'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>public class ShippingCalculator {</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@4f213a2_6'/>
+6
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_6'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    public ShippingResult calculate(int subtotalCents) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@4f213a2_7'/>
+7
+</td>
+<td class='survived'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_7'>2</a>
+<span>
+1. calculate : negated conditional &rarr; SURVIVED<br/>
+2. calculate : changed conditional boundary &rarr; SURVIVED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='survived'>        if (subtotalCents &#62;= 10000) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@4f213a2_8'/>
+8
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_8'>1</a>
+<span>
+1. calculate : replaced return value with null for com/demo/orders/service/ShippingCalculator::calculate &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>            return new ShippingResult(0, ShippingType.FREE);</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@4f213a2_9'/>
+9
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_9'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>        }</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@4f213a2_10'/>
+10
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_10'>1</a>
+<span>
+1. calculate : replaced return value with null for com/demo/orders/service/ShippingCalculator::calculate &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        return new ShippingResult(700, ShippingType.PAID);</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@4f213a2_11'/>
+11
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_11'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    }</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@4f213a2_12'/>
+12
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_12'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>    public record ShippingResult(int shippingCents, ShippingType shippingType) {}</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@4f213a2_13'/>
+13
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_13'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>}</span></pre></td></tr>
+
+
+
+<tr><td></td><td></td><td><h2>Mutations</h2></td></tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@4f213a2_7'>7</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_7'/> 
+
+<p class='SURVIVED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculate<br/><b>Killed by : </b>none</span></span> negated conditional &rarr; SURVIVED</p> <p class='SURVIVED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>calculate<br/><b>Killed by : </b>none</span></span> changed conditional boundary &rarr; SURVIVED</p> 
+</td>
+</tr>
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@4f213a2_8'>8</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_8'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculate<br/><b>Killed by : </b>com.demo.orders.unit.PricingCalculatorTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.PricingCalculatorTest]/[method:simpleExecutionVipHighAmount()]</span></span> replaced return value with null for com/demo/orders/service/ShippingCalculator::calculate &rarr; KILLED</p> 
+</td>
+</tr>
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@4f213a2_10'>10</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@4f213a2_10'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculate<br/><b>Killed by : </b>com.demo.orders.unit.PricingCalculatorTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.PricingCalculatorTest]/[method:simpleExecutionRegularBoundaryAmount()]</span></span> replaced return value with null for com/demo/orders/service/ShippingCalculator::calculate &rarr; KILLED</p> 
+</td>
+</tr>
+
+</table>
+
+
+<h2>Active mutators</h2>
+<ul>
+<li class='mutator'>CONDITIONALS_BOUNDARY</li>
+<li class='mutator'>EMPTY_RETURNS</li>
+<li class='mutator'>FALSE_RETURNS</li>
+<li class='mutator'>INCREMENTS</li>
+<li class='mutator'>INVERT_NEGS</li>
+<li class='mutator'>MATH</li>
+<li class='mutator'>NEGATE_CONDITIONALS</li>
+<li class='mutator'>NULL_RETURNS</li>
+<li class='mutator'>PRIMITIVE_RETURNS</li>
+<li class='mutator'>TRUE_RETURNS</li>
+<li class='mutator'>VOID_METHOD_CALLS</li>
+
+</ul>
+
+<h2>Tests examined</h2>
+<ul>
+<li>com.demo.orders.unit.ShippingCalculatorComprehensiveTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.ShippingCalculatorComprehensiveTest]/[method:shippingResultRecordConsistency()] (0 ms)</li><li>com.demo.orders.unit.ShippingCalculatorComprehensiveTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.ShippingCalculatorComprehensiveTest]/[method:shippingThresholdBehaviorAtAndAround10000()] (0 ms)</li><li>com.demo.orders.unit.ShippingCalculatorComprehensiveTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.ShippingCalculatorComprehensiveTest]/[method:executeCalculateWithBoundaryAmount()] (0 ms)</li><li>com.demo.orders.unit.ShippingCalculatorComprehensiveTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.ShippingCalculatorComprehensiveTest]/[method:executeCalculateWithMediumAmount()] (0 ms)</li><li>com.demo.orders.unit.ShippingCalculatorComprehensiveTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.ShippingCalculatorComprehensiveTest]/[method:executeCalculateWithLargeAmount()] (0 ms)</li><li>com.demo.orders.unit.ShippingCalculatorComprehensiveTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.ShippingCalculatorComprehensiveTest]/[method:executeCalculateWithZeroAmount()] (0 ms)</li><li>com.demo.orders.unit.ShippingCalculatorComprehensiveTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.ShippingCalculatorComprehensiveTest]/[method:largeAmountsAlwaysFreeShipping()] (0 ms)</li><li>com.demo.orders.unit.ShippingCalculatorComprehensiveTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.ShippingCalculatorComprehensiveTest]/[method:smallAmountsAlwaysHavePaidShipping()] (0 ms)</li><li>com.demo.orders.unit.ShippingCalculatorComprehensiveTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.ShippingCalculatorComprehensiveTest]/[method:executeCalculateWithSmallAmount()] (0 ms)</li><li>com.demo.orders.unit.ShippingCalculatorTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.ShippingCalculatorTest]/[method:underHundredIsPaidShipping()] (0 ms)</li><li>com.demo.orders.unit.ShippingCalculatorTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.ShippingCalculatorTest]/[method:aboveHundredIsFreeShipping()] (0 ms)</li><li>com.demo.orders.unit.ShippingCalculatorTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.ShippingCalculatorTest]/[method:atHundredIsFreeShipping()] (0 ms)</li><li>com.demo.orders.unit.ShippingCalculatorComprehensiveTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.ShippingCalculatorComprehensiveTest]/[method:shippingCostsForAllRanges()] (0 ms)</li><li>com.demo.orders.unit.PricingCalculatorTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.PricingCalculatorTest]/[method:simpleExecutionVipZeroAmount()] (0 ms)</li><li>com.demo.orders.unit.PricingCalculatorTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.PricingCalculatorTest]/[method:simpleExecutionRegularMidAmount()] (0 ms)</li><li>com.demo.orders.unit.PricingCalculatorTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.PricingCalculatorTest]/[method:regularBelowFiftyNoDiscountPaidShipping()] (0 ms)</li><li>com.demo.orders.unit.PricingCalculatorTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.PricingCalculatorTest]/[method:totalNeverNegative()] (0 ms)</li><li>com.demo.orders.unit.PricingCalculatorTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.PricingCalculatorTest]/[method:simpleExecutionRegularBoundaryAmount()] (0 ms)</li><li>com.demo.orders.unit.PricingCalculatorTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.PricingCalculatorTest]/[method:simpleExecutionRegularLowAmount()] (0 ms)</li><li>com.demo.orders.unit.PricingCalculatorTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.PricingCalculatorTest]/[method:simpleExecutionVipHighAmount()] (0 ms)</li><li>com.demo.orders.unit.PricingCalculatorTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.PricingCalculatorTest]/[method:vipDiscountAppliedAndFreeShippingIfOverHundred()] (0 ms)</li><li>com.demo.orders.unit.PricingCalculatorTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.PricingCalculatorTest]/[method:regularAtFiftyGetsDiscountPaidShipping()] (0 ms)</li><li>com.demo.orders.unit.OrderServiceUnitTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.OrderServiceUnitTest]/[method:createWithVipGetsDiscountInMostCases()] (0 ms)</li><li>com.demo.orders.unit.OrderServiceUnitTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.OrderServiceUnitTest]/[method:vipOrderWithHighAmountFreeShippingAndDiscount()] (0 ms)</li><li>com.demo.orders.unit.OrderServiceUnitTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.OrderServiceUnitTest]/[method:createWithMultipleLineItemsCalculatesCorrectly()] (0 ms)</li><li>com.demo.orders.unit.OrderServiceUnitTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.OrderServiceUnitTest]/[method:createOrderWithVaryingTiersAndAmountsProducesExpectedResults()] (0 ms)</li><li>com.demo.orders.unit.OrderServiceUnitTest.[engine:junit-jupiter]/[class:com.demo.orders.unit.OrderServiceUnitTest]/[method:createPersistsAndReturnsCreatedOrder()] (91 ms)</li><li>com.demo.orders.it.OrderControllerIT.[engine:junit-jupiter]/[class:com.demo.orders.it.OrderControllerIT]/[method:createOrderHappyPath()] (111 ms)</li>
+</ul>
+
+<br/>
+
+Report generated by <a href='https://pitest.org'>PIT</a> 1.15.8
+
+</body>
+</html>

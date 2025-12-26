@@ -1,0 +1,9 @@
+/Users/coder/tqs-demo-order-service-15tests/src/test/java/com/demo/orders/unit/LightweightSmokeTest.java
+/Users/coder/tqs-demo-order-service-15tests/src/test/java/com/demo/orders/unit/DiscountPolicyTest.java
+/Users/coder/tqs-demo-order-service-15tests/src/test/java/com/demo/orders/it/SpringContextIT.java
+/Users/coder/tqs-demo-order-service-15tests/src/test/java/com/demo/orders/unit/DiscountPolicyComprehensiveTest.java
+/Users/coder/tqs-demo-order-service-15tests/src/test/java/com/demo/orders/unit/ShippingCalculatorTest.java
+/Users/coder/tqs-demo-order-service-15tests/src/test/java/com/demo/orders/it/OrderControllerIT.java
+/Users/coder/tqs-demo-order-service-15tests/src/test/java/com/demo/orders/unit/OrderServiceUnitTest.java
+/Users/coder/tqs-demo-order-service-15tests/src/test/java/com/demo/orders/unit/PricingCalculatorTest.java
+/Users/coder/tqs-demo-order-service-15tests/src/test/java/com/demo/orders/unit/ShippingCalculatorComprehensiveTest.java

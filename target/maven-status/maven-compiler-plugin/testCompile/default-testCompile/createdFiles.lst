@@ -1,0 +1,9 @@
+com/demo/orders/it/OrderControllerIT.class
+com/demo/orders/unit/PricingCalculatorTest.class
+com/demo/orders/unit/DiscountPolicyComprehensiveTest.class
+com/demo/orders/it/SpringContextIT.class
+com/demo/orders/unit/OrderServiceUnitTest.class
+com/demo/orders/unit/DiscountPolicyTest.class
+com/demo/orders/unit/ShippingCalculatorComprehensiveTest.class
+com/demo/orders/unit/LightweightSmokeTest.class
+com/demo/orders/unit/ShippingCalculatorTest.class

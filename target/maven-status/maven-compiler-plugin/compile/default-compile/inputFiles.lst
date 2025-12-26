@@ -1,0 +1,16 @@
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/domain/Order.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/api/OrderResponse.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/repo/OrderJpaRepository.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/service/ShippingCalculator.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/service/PricingCalculator.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/api/CreateOrderRequest.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/domain/CustomerTier.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/domain/LineItem.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/repo/OrderEntity.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/OrderServiceDemoApplication.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/api/OrderController.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/service/OrderService.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/util/Ids.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/service/DiscountPolicy.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/domain/OrderStatus.java
+/Users/coder/tqs-demo-order-service-15tests/src/main/java/com/demo/orders/domain/ShippingType.java
